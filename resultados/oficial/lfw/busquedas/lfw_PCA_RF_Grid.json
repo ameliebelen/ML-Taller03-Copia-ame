@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "PCA",
+  "ensamble": "RF",
+  "estrategia": "Grid",
+  "best_index": 5,
+  "mejores_parametros": "{'clasificador__max_depth': 20, 'clasificador__min_samples_leaf': 1, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.1753490517970205,
+  "de_cv": 0.015231033954856385,
+  "tiempo_busqueda_s": 47.646915083998465,
+  "tiempo_reajuste_s": 2.799867868423462,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "63b336e9b048499f2ded8dc2370bd1d66fe8420d4cd6483a30edbab0723e9da3",
+  "modelo_sha256": "feab24840911040055a19d8a855e6e81c284f105fda206c31e2f334af31c0d8e",
+  "terminada": "2026-12-16T04:29:57.348515-03:00"
+}

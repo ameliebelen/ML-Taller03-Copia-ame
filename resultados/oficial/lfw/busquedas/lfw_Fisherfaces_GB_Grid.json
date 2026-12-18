@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "Fisherfaces",
+  "ensamble": "GB",
+  "estrategia": "Grid",
+  "best_index": 7,
+  "mejores_parametros": "{'clasificador__learning_rate': 0.1, 'clasificador__max_depth': 1, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.309381866689682,
+  "de_cv": 0.003736086245903945,
+  "tiempo_busqueda_s": 365.8784021669999,
+  "tiempo_reajuste_s": 11.73468279838562,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "30004c8951a9eee4995f72bf7c3a29745bbc1c2fb62c6da123f778f22a41a6bd",
+  "modelo_sha256": "bf53693c4f2ee2455cc09954441593a1a978cb9e8543d376aabb16bcc483b1a2",
+  "terminada": "2026-12-16T05:01:37.894073-03:00"
+}

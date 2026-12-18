@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "PCA",
+  "ensamble": "ADA",
+  "estrategia": "Random",
+  "best_index": 0,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 1.0, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.05850311915965428,
+  "de_cv": 0.011503156166541609,
+  "tiempo_busqueda_s": 26.273673542003962,
+  "tiempo_reajuste_s": 2.499027967453003,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "2137c9c3e481bfe407d84692f98e092c0e52bb1d175517b8896da88133fb0e2d",
+  "modelo_sha256": "c27cf09ef214a6a0b184e6e5bcd55c5d4e668007e1a30da488ea0557433834a1",
+  "terminada": "2026-12-16T04:31:41.097241-03:00"
+}

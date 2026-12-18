@@ -1,0 +1,19 @@
+{
+  "base": "olivetti",
+  "representacion": "LDA",
+  "ensamble": "RF",
+  "estrategia": "Grid",
+  "best_index": 9,
+  "mejores_parametros": "{'clasificador__max_depth': None, 'clasificador__min_samples_leaf': 1, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.9306349206349206,
+  "de_cv": 0.0022844187245435335,
+  "tiempo_busqueda_s": 5.491525000004913,
+  "tiempo_reajuste_s": 0.2309420108795166,
+  "contexto_sha256": "9f5a2c6e8e8c563fd523cfdddea33553d4b30bbf2db0eab29c04320102bb1d0d",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "034f4e31ccb72637548a516301636a4d9541cb3a8fc6e5f06e3199c0c5dc0ee3",
+  "modelo_sha256": "fd1d310e9fcca7f95e9348683ec028004e7a9a56bdb53fb4da7fc73def0d3265",
+  "terminada": "2026-12-16T04:26:28.245532-03:00"
+}

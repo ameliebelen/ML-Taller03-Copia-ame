@@ -1,0 +1,109 @@
+{
+  "base": "lfw",
+  "criterio": {
+    "ensamble": "Por representación gana el ensamble con mayor macro-F1 CV entre sus búsquedas. Ante un empate exacto decide la menor desviación entre folds y luego el orden RF, ADA, GB.",
+    "estrategia": "Se recomienda RandomizedSearchCV si su macro-F1 CV queda a lo más 0.01 por debajo de GridSearchCV y además tarda menos; en otro caso, GridSearchCV. El margen es un criterio práctico, no una prueba estadística: se acepta ceder hasta un punto de macro-F1 a cambio de hacer la mitad de los ajustes de validación.",
+    "modelo_web": "La interfaz parte con el ensamble ganador de la representación de mayor macro-F1 CV y la estrategia recomendada para ese par."
+  },
+  "tolerancia_f1": 0.01,
+  "ganador_por_representacion": {
+    "PCA": {
+      "ensamble": "RF",
+      "f1_cv": 0.1753490517970205,
+      "de_cv": 0.015231033954856385,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 23.039098041990655
+    },
+    "LDA": {
+      "ensamble": "RF",
+      "f1_cv": 0.16945013617722537,
+      "de_cv": 0.013967795825793564,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0036929624564716323,
+      "ahorro_random_s": 21.886312541988445
+    },
+    "Fisherfaces": {
+      "ensamble": "RF",
+      "f1_cv": 0.4304891400291632,
+      "de_cv": 0.0202651140717603,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0010780688934050597,
+      "ahorro_random_s": 22.661884041997837
+    }
+  },
+  "estrategia_por_par": {
+    "PCA_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 23.039098041990655
+    },
+    "PCA_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.010892971565927542,
+      "ahorro_random_s": 26.225575167001807
+    },
+    "PCA_GB": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.021247049588179107,
+      "ahorro_random_s": 160.6088903320051
+    },
+    "LDA_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0036929624564716323,
+      "ahorro_random_s": 21.886312541988445
+    },
+    "LDA_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.019602940592312747,
+      "ahorro_random_s": 27.098464250011602
+    },
+    "LDA_GB": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.008372141409389591,
+      "ahorro_random_s": 168.0704193329875
+    },
+    "Fisherfaces_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0010780688934050597,
+      "ahorro_random_s": 22.661884041997837
+    },
+    "Fisherfaces_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.04048636137493555,
+      "ahorro_random_s": 26.727428915997734
+    },
+    "Fisherfaces_GB": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.04251251677318241,
+      "ahorro_random_s": 169.810014667004
+    }
+  },
+  "modelo_web": {
+    "base": "lfw",
+    "representacion": "Fisherfaces",
+    "ensamble": "RF",
+    "estrategia": "Random"
+  },
+  "busquedas": {
+    "lfw_PCA_RF_Grid": "140c71c1254b68c9df6a1c9528fac269fce9036f6dcb1fb4c10206d100e1569a",
+    "lfw_PCA_RF_Random": "6ebfa6576fa9b274c87258aaa622b067f0d61c67f99528ee3eadec3efc11be95",
+    "lfw_PCA_ADA_Grid": "bc5880d23fc6337b12a8ac72ad0d2ded38cc2cc91d1dfeef6a0cfc57e14ca7a4",
+    "lfw_PCA_ADA_Random": "e8e0304793ae2760a05f360286953a0aa2ebda48e2a9e5fb737e879514048f1a",
+    "lfw_PCA_GB_Grid": "b51620e81567188e27007acb8e3457b638d5e5678c8c27d750487f72a276dc55",
+    "lfw_PCA_GB_Random": "5bc9c9a2334eff0d07bb1a9cb69b0da4f1660bf6a415b33ca0af23300473a068",
+    "lfw_LDA_RF_Grid": "9c146a5763ce3023b7e699b7f0c7cc9fb186f5de2e69e50982b8514f25393a89",
+    "lfw_LDA_RF_Random": "2cb3eae4285254f9e9720a3652cf88d8bd34b650c8628eefbd080a62fdc0c931",
+    "lfw_LDA_ADA_Grid": "7fe04c059685633fbf57f1420c4efb1a03cb6c947e505aee2a219418e20243a3",
+    "lfw_LDA_ADA_Random": "5ef144584dbdbbe842ad51986100e41b5c0d37f5b6df54761cf5aa6d83f9be20",
+    "lfw_LDA_GB_Grid": "531f2eb265edea49f5933390e0a5df387f31a6a0a6adb83826a9b10f3b4769a6",
+    "lfw_LDA_GB_Random": "0b963421289125b103ac2d0656b38ec2f8d004fbdf28be7fea7fbd0d3686d2f8",
+    "lfw_Fisherfaces_RF_Grid": "9b6873fff6a9bc0d7d58667e2de015115e62207435a7f847d5ff4e13b0583053",
+    "lfw_Fisherfaces_RF_Random": "dad0d73181faa4286a7c8a53c2509a5dbddc286e6010b302cc65394e5b5ee92e",
+    "lfw_Fisherfaces_ADA_Grid": "2395b65048550421f9969302c3609e836baa0493cb23252c6457d5a0447d83ff",
+    "lfw_Fisherfaces_ADA_Random": "7cd1b489fb82db8f7103bd2690a1c567a4f30c1995f0343cf36b5ec289d5d238",
+    "lfw_Fisherfaces_GB_Grid": "65d62eb5b85b4a461adf6cf7cf66a8ade71b0d73270bacc2eb39157677b9ddc3",
+    "lfw_Fisherfaces_GB_Random": "1ed38c3176d88ce8bdcda7e2a6ee8abeee5d26cb5147de7facc6f62bebc48e7f"
+  },
+  "congelada": "2026-12-16T05:04:54.137469-03:00"
+}

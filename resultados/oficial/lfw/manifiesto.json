@@ -1,0 +1,221 @@
+{
+  "corrida": "oficial",
+  "base": "lfw",
+  "iniciada": "2026-12-16T04:24:58.153003-03:00",
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "contexto": {
+    "protocolo": {
+      "representaciones": {
+        "PCA": {
+          "copy": "True",
+          "iterated_power": "'auto'",
+          "n_components": "20",
+          "n_oversamples": "10",
+          "power_iteration_normalizer": "'auto'",
+          "random_state": "None",
+          "svd_solver": "'full'",
+          "tol": "0.0",
+          "whiten": "False"
+        },
+        "LDA": {
+          "covariance_estimator": "None",
+          "n_components": "20",
+          "priors": "None",
+          "shrinkage": "None",
+          "solver": "'svd'",
+          "store_covariance": "False",
+          "tol": "0.0001"
+        },
+        "Fisherfaces": {
+          "lda": "LinearDiscriminantAnalysis(n_components=20)",
+          "lda__covariance_estimator": "None",
+          "lda__n_components": "20",
+          "lda__priors": "None",
+          "lda__shrinkage": "None",
+          "lda__solver": "'svd'",
+          "lda__store_covariance": "False",
+          "lda__tol": "0.0001",
+          "memory": "None",
+          "pca": "PCA(n_components=100, svd_solver='full')",
+          "pca__copy": "True",
+          "pca__iterated_power": "'auto'",
+          "pca__n_components": "100",
+          "pca__n_oversamples": "10",
+          "pca__power_iteration_normalizer": "'auto'",
+          "pca__random_state": "None",
+          "pca__svd_solver": "'full'",
+          "pca__tol": "0.0",
+          "pca__whiten": "False",
+          "steps": "[('pca', PCA(n_components=100, svd_solver='full')), ('lda', LinearDiscriminantAnalysis(n_components=20))]",
+          "transform_input": "None",
+          "verbose": "False"
+        }
+      },
+      "ensambles": {
+        "RF": {
+          "bootstrap": "True",
+          "ccp_alpha": "0.0",
+          "class_weight": "None",
+          "criterion": "'gini'",
+          "max_depth": "None",
+          "max_features": "'sqrt'",
+          "max_leaf_nodes": "None",
+          "max_samples": "None",
+          "min_impurity_decrease": "0.0",
+          "min_samples_leaf": "1",
+          "min_samples_split": "2",
+          "min_weight_fraction_leaf": "0.0",
+          "monotonic_cst": "None",
+          "n_estimators": "100",
+          "n_jobs": "1",
+          "oob_score": "False",
+          "random_state": "42",
+          "verbose": "0",
+          "warm_start": "False"
+        },
+        "ADA": {
+          "estimator": "DecisionTreeClassifier(random_state=42)",
+          "estimator__ccp_alpha": "0.0",
+          "estimator__class_weight": "None",
+          "estimator__criterion": "'gini'",
+          "estimator__max_depth": "None",
+          "estimator__max_features": "None",
+          "estimator__max_leaf_nodes": "None",
+          "estimator__min_impurity_decrease": "0.0",
+          "estimator__min_samples_leaf": "1",
+          "estimator__min_samples_split": "2",
+          "estimator__min_weight_fraction_leaf": "0.0",
+          "estimator__monotonic_cst": "None",
+          "estimator__random_state": "42",
+          "estimator__splitter": "'best'",
+          "learning_rate": "1.0",
+          "n_estimators": "50",
+          "random_state": "42"
+        },
+        "GB": {
+          "ccp_alpha": "0.0",
+          "criterion": "'deprecated'",
+          "init": "None",
+          "learning_rate": "0.1",
+          "loss": "'log_loss'",
+          "max_depth": "3",
+          "max_features": "None",
+          "max_leaf_nodes": "None",
+          "min_impurity_decrease": "0.0",
+          "min_samples_leaf": "1",
+          "min_samples_split": "2",
+          "min_weight_fraction_leaf": "0.0",
+          "n_estimators": "100",
+          "n_iter_no_change": "None",
+          "random_state": "42",
+          "subsample": "1.0",
+          "tol": "0.0001",
+          "validation_fraction": "0.1",
+          "verbose": "0",
+          "warm_start": "False"
+        }
+      },
+      "espacios": {
+        "RF": {
+          "clasificador__n_estimators": [
+            100,
+            200
+          ],
+          "clasificador__max_depth": [
+            10,
+            20,
+            null
+          ],
+          "clasificador__min_samples_leaf": [
+            1,
+            2
+          ]
+        },
+        "ADA": {
+          "clasificador__n_estimators": [
+            100,
+            200
+          ],
+          "clasificador__learning_rate": [
+            0.05,
+            0.1,
+            1.0
+          ],
+          "clasificador__estimator__max_depth": [
+            1,
+            2
+          ]
+        },
+        "GB": {
+          "clasificador__n_estimators": [
+            50,
+            100
+          ],
+          "clasificador__learning_rate": [
+            0.05,
+            0.1
+          ],
+          "clasificador__max_depth": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      "semilla": 42,
+      "n_iter_random": 6,
+      "hilos_blas": 1
+    },
+    "datos": {
+      "X_sha256": "dafd86dd31dd5f730a11301d72d11f4ee2e2026463298abf405148a5c3277b38",
+      "X_forma": [
+        2773,
+        2914
+      ],
+      "X_tipo": "float32",
+      "y_sha256": "9a57b104ff1f1d54062430349c9e86cd9faafee9e41ab033e67a61c91695ddf5",
+      "y_forma": [
+        2773
+      ],
+      "y_tipo": "int64",
+      "imagen_alto_ancho": [
+        62,
+        47
+      ],
+      "n_clases": 50,
+      "identidades_sha256": "2c033455bee67a93eb78c34e5b62d5c25f351847d7de8f3645445233465a503a",
+      "indices_fuente_sha256": "20f1737c19a3425196f55ec53afb267da0c40e582c94e20aeff4fc1832836044"
+    },
+    "particion": {
+      "train_sha256": "0a53da7b71448e4a45aea928be56bd9fec173daecbfe8eaafe668aa2e6c9093b",
+      "test_sha256": "e74f46483e2e24f86f90efdbad662a1abfcd59150616be309c673966119b676f",
+      "folds_sha256": "8ad4cc29c4a91908fe00f602db6058c52d87ed34eceeb4d5f589fded4bb4e6dd",
+      "n_train": 2079,
+      "n_test": 694,
+      "fraccion_test": 0.25,
+      "n_folds": 3,
+      "semilla": 42
+    },
+    "codigo_sha256": "621aa7acaf231e3b59ef41bfe3dcf08a07ea91d08d12dbddb446e198b3559b94",
+    "versiones": {
+      "python": "3.11.18",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.8.0",
+      "pillow": "13.0.0",
+      "matplotlib": "3.11.2",
+      "streamlit": "1.67.0"
+    },
+    "equipo": {
+      "procesador": "Apple M4",
+      "arquitectura": "arm64",
+      "nucleos": 10,
+      "memoria_gib": 16.0,
+      "sistema": "Darwin",
+      "version_sistema": "27.2.0"
+    }
+  }
+}

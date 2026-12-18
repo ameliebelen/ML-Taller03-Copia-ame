@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "Fisherfaces",
+  "ensamble": "ADA",
+  "estrategia": "Random",
+  "best_index": 0,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 1.0, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.16642169930446235,
+  "de_cv": 0.018997532195735082,
+  "tiempo_busqueda_s": 26.523775708992616,
+  "tiempo_reajuste_s": 2.520185947418213,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "b63c55287d62f2573de09f91016c5950d076b2e7d447decb191152ab6f25976c",
+  "modelo_sha256": "a5526b22b868214a65939f3a9426bf9b9d98ed62fab49bf8da9c5d44f6fa1789",
+  "terminada": "2026-12-16T04:55:31.946557-03:00"
+}

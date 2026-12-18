@@ -1,0 +1,19 @@
+{
+  "base": "olivetti",
+  "representacion": "PCA",
+  "ensamble": "ADA",
+  "estrategia": "Random",
+  "best_index": 0,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 1.0, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.3373195246111913,
+  "de_cv": 0.045713868387019074,
+  "tiempo_busqueda_s": 2.9589033750089584,
+  "tiempo_reajuste_s": 0.1758878231048584,
+  "contexto_sha256": "9f5a2c6e8e8c563fd523cfdddea33553d4b30bbf2db0eab29c04320102bb1d0d",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "68a204e04e8dd2594dce02652955f8488c745f0582776dfe7b2926c3f2da592e",
+  "modelo_sha256": "09e56c605c311f1f452759d90bd854ed4fdfca34c9ed4704ba98180f1735d8dd",
+  "terminada": "2026-12-16T04:25:15.051036-03:00"
+}

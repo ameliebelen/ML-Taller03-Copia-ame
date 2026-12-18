@@ -1,0 +1,19 @@
+{
+  "base": "olivetti",
+  "representacion": "Fisherfaces",
+  "ensamble": "RF",
+  "estrategia": "Grid",
+  "best_index": 9,
+  "mejores_parametros": "{'clasificador__max_depth': None, 'clasificador__min_samples_leaf': 1, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.8813690476190477,
+  "de_cv": 0.014578108879528985,
+  "tiempo_busqueda_s": 5.355002750002313,
+  "tiempo_reajuste_s": 0.22392702102661133,
+  "contexto_sha256": "9f5a2c6e8e8c563fd523cfdddea33553d4b30bbf2db0eab29c04320102bb1d0d",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "ea79edb74f240e2f879f4e38c410452c53061cbf9f9d98ed98d4fd46798b1f94",
+  "modelo_sha256": "b7dfa18da8af547e8d41ef9fa3f16b43e033390f7f5fa821ac8e426f2ebc51e1",
+  "terminada": "2026-12-16T04:27:53.527142-03:00"
+}

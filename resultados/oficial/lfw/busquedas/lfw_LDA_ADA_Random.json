@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "LDA",
+  "ensamble": "ADA",
+  "estrategia": "Random",
+  "best_index": 0,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 1.0, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.05777339835886206,
+  "de_cv": 0.005625351661166777,
+  "tiempo_busqueda_s": 26.991103916996508,
+  "tiempo_reajuste_s": 2.584691286087036,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "4fd172f67a16b137995b32a70baf90a6145a2ed97ca66009fee06483f27a0341",
+  "modelo_sha256": "42568eb66437a7858206c7725182dfe39f7e64c1fefa495bf076e2f6417f102b",
+  "terminada": "2026-12-16T04:43:39.039653-03:00"
+}

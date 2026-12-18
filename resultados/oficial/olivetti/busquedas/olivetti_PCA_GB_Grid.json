@@ -1,0 +1,19 @@
+{
+  "base": "olivetti",
+  "representacion": "PCA",
+  "ensamble": "GB",
+  "estrategia": "Grid",
+  "best_index": 9,
+  "mejores_parametros": "{'clasificador__learning_rate': 0.1, 'clasificador__max_depth': 2, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.4645574795574796,
+  "de_cv": 0.015030784119290989,
+  "tiempo_busqueda_s": 44.51779054099461,
+  "tiempo_reajuste_s": 2.186060905456543,
+  "contexto_sha256": "9f5a2c6e8e8c563fd523cfdddea33553d4b30bbf2db0eab29c04320102bb1d0d",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "e4e1c08fdc5daba624bcb55f61b7653b1e3273044691bab7bfb2afd032ae7d09",
+  "modelo_sha256": "47dcd851ba5331ac7ebb6e89f6fc5674ea2904f83c09a647dd23d8b37199f294",
+  "terminada": "2026-12-16T04:25:59.630523-03:00"
+}

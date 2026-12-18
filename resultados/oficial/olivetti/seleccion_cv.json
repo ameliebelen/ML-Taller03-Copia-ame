@@ -1,0 +1,109 @@
+{
+  "base": "olivetti",
+  "criterio": {
+    "ensamble": "Por representación gana el ensamble con mayor macro-F1 CV entre sus búsquedas. Ante un empate exacto decide la menor desviación entre folds y luego el orden RF, ADA, GB.",
+    "estrategia": "Se recomienda RandomizedSearchCV si su macro-F1 CV queda a lo más 0.01 por debajo de GridSearchCV y además tarda menos; en otro caso, GridSearchCV. El margen es un criterio práctico, no una prueba estadística: se acepta ceder hasta un punto de macro-F1 a cambio de hacer la mitad de los ajustes de validación.",
+    "modelo_web": "La interfaz parte con el ensamble ganador de la representación de mayor macro-F1 CV y la estrategia recomendada para ese par."
+  },
+  "tolerancia_f1": 0.01,
+  "ganador_por_representacion": {
+    "PCA": {
+      "ensamble": "RF",
+      "f1_cv": 0.875,
+      "de_cv": 0.005428754174033427,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.004384920634920575,
+      "ahorro_random_s": 2.5909495420055464
+    },
+    "LDA": {
+      "ensamble": "RF",
+      "f1_cv": 0.9306349206349206,
+      "de_cv": 0.0022844187245435335,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 2.807603500012192
+    },
+    "Fisherfaces": {
+      "ensamble": "RF",
+      "f1_cv": 0.8813690476190477,
+      "de_cv": 0.014578108879528985,
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 2.7366082910011755
+    }
+  },
+  "estrategia_por_par": {
+    "PCA_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.004384920634920575,
+      "ahorro_random_s": 2.5909495420055464
+    },
+    "PCA_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.05611294874775269,
+      "ahorro_random_s": 3.4671249999810243
+    },
+    "PCA_GB": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 21.51209687399387
+    },
+    "LDA_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 2.807603500012192
+    },
+    "LDA_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.08290131209527118,
+      "ahorro_random_s": 3.476221042990801
+    },
+    "LDA_GB": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.017375541125541183,
+      "ahorro_random_s": 20.38142770800914
+    },
+    "Fisherfaces_RF": {
+      "estrategia": "Random",
+      "perdida_f1_cv_random": 0.0,
+      "ahorro_random_s": 2.7366082910011755
+    },
+    "Fisherfaces_ADA": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.010827935204714756,
+      "ahorro_random_s": 3.396584125002846
+    },
+    "Fisherfaces_GB": {
+      "estrategia": "Grid",
+      "perdida_f1_cv_random": 0.023518287268287252,
+      "ahorro_random_s": 21.08580124998116
+    }
+  },
+  "modelo_web": {
+    "base": "olivetti",
+    "representacion": "LDA",
+    "ensamble": "RF",
+    "estrategia": "Random"
+  },
+  "busquedas": {
+    "olivetti_PCA_RF_Grid": "98602c3745dceed790a74cd559d6c54b2c64c2b435d92113c9b9bc57ac7c8076",
+    "olivetti_PCA_RF_Random": "3440dfd819d6c2a101736d871efee8b73b22113d4fc31bffb2e9af849ed9b978",
+    "olivetti_PCA_ADA_Grid": "d1a187458b4c15ae07ed99482d9abfab9fd8c2269a719549c27bf63fd72c6347",
+    "olivetti_PCA_ADA_Random": "a8a431b3db036159dc29157decf529b048efc2e1f4a18a314e59532d6b22a647",
+    "olivetti_PCA_GB_Grid": "26267e76e5c6ce925aa13afbb10d3664c1ae0e1ab617e615aa37eb360b566072",
+    "olivetti_PCA_GB_Random": "04cd81c57c37bd472ebf51cc16834c45d55ffbf02701d5d414d304e870b1ddc9",
+    "olivetti_LDA_RF_Grid": "271fd1baadfe8dfdea427f55598af2921711bc345ad218402e728f29496729d3",
+    "olivetti_LDA_RF_Random": "6ac3bfd8f1716b38b1063d83edb44dc3a4a8e60a3386457dc97f84caf94dca11",
+    "olivetti_LDA_ADA_Grid": "32202c092c891142297dbd044571b11742e0fce00aca3cecf51f50f188015bb6",
+    "olivetti_LDA_ADA_Random": "e12dac63f06f0cf44bf4fbf83306ba1907b6f8cd6aeb94a3f7474e8cadceb53e",
+    "olivetti_LDA_GB_Grid": "e74beea37a9906b17d735d38236fb9bf41498911f7074086b03f9f3eeaa67d10",
+    "olivetti_LDA_GB_Random": "af2f43ee7011106c3f6bfb8c337ef097a0481c672253b08939fda16246a0a061",
+    "olivetti_Fisherfaces_RF_Grid": "5c4982813aa5773b330be156927f7d5371e5913bc22158d64e7a3099430412f0",
+    "olivetti_Fisherfaces_RF_Random": "477029e8bbafbbc097d42e5536969e822118ccaa88b79a18d153be5fc6b7f5fc",
+    "olivetti_Fisherfaces_ADA_Grid": "5ed21a62333d249aa98517beef37cf19784afad6a9d40d5ff791b77c24d2510e",
+    "olivetti_Fisherfaces_ADA_Random": "7392290eb89192d7d9151264181f10d9c84f970d4c18fd1ceb0bc3879b58b594",
+    "olivetti_Fisherfaces_GB_Grid": "fb01c80aefa85438375d4399828cc4491f38cb2e8427e999be36d7f07de340bb",
+    "olivetti_Fisherfaces_GB_Random": "4f112c57fcfef449642216f323c647752d3147dae95c7850e8ee38bcc4fb853d"
+  },
+  "congelada": "2026-12-16T05:04:54.074595-03:00"
+}

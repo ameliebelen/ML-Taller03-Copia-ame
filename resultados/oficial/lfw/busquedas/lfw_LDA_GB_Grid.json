@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "LDA",
+  "ensamble": "GB",
+  "estrategia": "Grid",
+  "best_index": 7,
+  "mejores_parametros": "{'clasificador__learning_rate': 0.1, 'clasificador__max_depth': 1, 'clasificador__n_estimators': 100}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.1048309850058608,
+  "de_cv": 0.0042075351855483615,
+  "tiempo_busqueda_s": 364.82048562499403,
+  "tiempo_reajuste_s": 11.698338031768799,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "534a47062f7d0a6283b32168c0e2a661c9319412915183a10c190d444c63b5ef",
+  "modelo_sha256": "2766cc5a31f00e6252fbb6136287f686849053eb809c244924a01c3b16718286",
+  "terminada": "2026-12-16T04:49:43.959909-03:00"
+}

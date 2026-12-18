@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "PCA",
+  "ensamble": "RF",
+  "estrategia": "Random",
+  "best_index": 4,
+  "mejores_parametros": "{'clasificador__max_depth': 20, 'clasificador__min_samples_leaf': 1, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.1753490517970205,
+  "de_cv": 0.015231033954856385,
+  "tiempo_busqueda_s": 24.60781704200781,
+  "tiempo_reajuste_s": 2.7997629642486572,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "38415236901799f8ba2536c3b73fb628725cf2ccfec35819cc22f26d37f93342",
+  "modelo_sha256": "feab24840911040055a19d8a855e6e81c284f105fda206c31e2f334af31c0d8e",
+  "terminada": "2026-12-16T04:30:22.256428-03:00"
+}

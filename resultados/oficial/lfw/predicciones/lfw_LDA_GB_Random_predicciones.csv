@@ -1,0 +1,695 @@
+posicion_test,indice_foto,id_real,id_predicho,nombre_real,nombre_predicho,acierto
+0,1872,47,19,Vicente Fox,Jack Straw,False
+1,1031,31,31,Lleyton Hewitt,Lleyton Hewitt,True
+2,1740,0,23,Alejandro Toledo,Jeremy Greenstock,False
+3,1836,42,42,Silvio Berlusconi,Silvio Berlusconi,True
+4,2329,11,19,George W Bush,Jack Straw,False
+5,1235,3,24,Ariel Sharon,John Ashcroft,False
+6,2593,11,19,George W Bush,Jack Straw,False
+7,2067,9,2,Donald Rumsfeld,Andre Agassi,False
+8,424,3,28,Ariel Sharon,Junichiro Koizumi,False
+9,23,11,11,George W Bush,George W Bush,True
+10,912,35,25,Nestor Kirchner,John Negroponte,False
+11,729,9,0,Donald Rumsfeld,Alejandro Toledo,False
+12,1164,18,26,Hugo Chavez,Jose Maria Aznar,False
+13,1620,31,22,Lleyton Hewitt,Jennifer Capriati,False
+14,2166,1,34,Alvaro Uribe,Megawati Sukarnoputri,False
+15,1712,11,11,George W Bush,George W Bush,True
+16,1338,8,34,David Beckham,Megawati Sukarnoputri,False
+17,1325,21,20,Jean Chretien,Jacques Chirac,False
+18,1301,38,16,Roh Moo-hyun,Hamid Karzai,False
+19,1192,9,30,Donald Rumsfeld,Laura Bush,False
+20,1089,43,44,Tiger Woods,Tom Daschle,False
+21,1104,11,11,George W Bush,George W Bush,True
+22,2360,30,5,Laura Bush,Atal Bihari Vajpayee,False
+23,1267,33,39,Mahmoud Abbas,Rudolph Giuliani,False
+24,1209,1,36,Alvaro Uribe,Recep Tayyip Erdogan,False
+25,2539,9,34,Donald Rumsfeld,Megawati Sukarnoputri,False
+26,1159,18,26,Hugo Chavez,Jose Maria Aznar,False
+27,1409,20,1,Jacques Chirac,Alvaro Uribe,False
+28,2718,38,38,Roh Moo-hyun,Roh Moo-hyun,True
+29,1462,8,34,David Beckham,Megawati Sukarnoputri,False
+30,1368,21,1,Jean Chretien,Alvaro Uribe,False
+31,2586,0,30,Alejandro Toledo,Laura Bush,False
+32,216,34,44,Megawati Sukarnoputri,Tom Daschle,False
+33,66,4,47,Arnold Schwarzenegger,Vicente Fox,False
+34,142,20,11,Jacques Chirac,George W Bush,False
+35,571,2,22,Andre Agassi,Jennifer Capriati,False
+36,1477,15,49,Guillermo Coria,Winona Ryder,False
+37,1376,11,11,George W Bush,George W Bush,True
+38,87,29,18,Kofi Annan,Hugo Chavez,False
+39,546,18,34,Hugo Chavez,Megawati Sukarnoputri,False
+40,90,8,11,David Beckham,George W Bush,False
+41,2359,21,34,Jean Chretien,Megawati Sukarnoputri,False
+42,1987,40,0,Saddam Hussein,Alejandro Toledo,False
+43,1893,32,33,Luiz Inacio Lula da Silva,Mahmoud Abbas,False
+44,2103,15,15,Guillermo Coria,Guillermo Coria,True
+45,2494,49,10,Winona Ryder,George Robertson,False
+46,1647,42,37,Silvio Berlusconi,Ricardo Lagos,False
+47,1158,46,24,Tony Blair,John Ashcroft,False
+48,1929,11,38,George W Bush,Roh Moo-hyun,False
+49,1150,0,26,Alejandro Toledo,Jose Maria Aznar,False
+50,2302,47,23,Vicente Fox,Jeremy Greenstock,False
+51,2233,12,10,Gerhard Schroeder,George Robertson,False
+52,439,11,49,George W Bush,Winona Ryder,False
+53,2144,28,16,Junichiro Koizumi,Hamid Karzai,False
+54,2348,28,35,Junichiro Koizumi,Nestor Kirchner,False
+55,923,9,9,Donald Rumsfeld,Donald Rumsfeld,True
+56,2472,31,14,Lleyton Hewitt,Gray Davis,False
+57,165,33,42,Mahmoud Abbas,Silvio Berlusconi,False
+58,2599,6,7,Bill Clinton,Colin Powell,False
+59,1043,2,49,Andre Agassi,Winona Ryder,False
+60,1099,7,42,Colin Powell,Silvio Berlusconi,False
+61,815,9,44,Donald Rumsfeld,Tom Daschle,False
+62,2041,28,46,Junichiro Koizumi,Tony Blair,False
+63,778,12,26,Gerhard Schroeder,Jose Maria Aznar,False
+64,2397,9,9,Donald Rumsfeld,Donald Rumsfeld,True
+65,678,2,16,Andre Agassi,Hamid Karzai,False
+66,884,29,6,Kofi Annan,Bill Clinton,False
+67,1900,7,35,Colin Powell,Nestor Kirchner,False
+68,2749,10,35,George Robertson,Nestor Kirchner,False
+69,2162,30,45,Laura Bush,Tom Ridge,False
+70,893,13,24,Gloria Macapagal Arroyo,John Ashcroft,False
+71,2734,9,10,Donald Rumsfeld,George Robertson,False
+72,2479,45,45,Tom Ridge,Tom Ridge,True
+73,1064,11,49,George W Bush,Winona Ryder,False
+74,2738,7,7,Colin Powell,Colin Powell,True
+75,2681,11,5,George W Bush,Atal Bihari Vajpayee,False
+76,2298,29,9,Kofi Annan,Donald Rumsfeld,False
+77,566,26,23,Jose Maria Aznar,Jeremy Greenstock,False
+78,2066,41,44,Serena Williams,Tom Daschle,False
+79,2252,3,20,Ariel Sharon,Jacques Chirac,False
+80,1250,11,36,George W Bush,Recep Tayyip Erdogan,False
+81,2496,46,11,Tony Blair,George W Bush,False
+82,1692,7,39,Colin Powell,Rudolph Giuliani,False
+83,1116,12,12,Gerhard Schroeder,Gerhard Schroeder,True
+84,2165,11,34,George W Bush,Megawati Sukarnoputri,False
+85,1633,42,49,Silvio Berlusconi,Winona Ryder,False
+86,585,46,23,Tony Blair,Jeremy Greenstock,False
+87,61,22,19,Jennifer Capriati,Jack Straw,False
+88,872,1,23,Alvaro Uribe,Jeremy Greenstock,False
+89,1820,46,4,Tony Blair,Arnold Schwarzenegger,False
+90,443,49,49,Winona Ryder,Winona Ryder,True
+91,1527,35,0,Nestor Kirchner,Alejandro Toledo,False
+92,616,7,23,Colin Powell,Jeremy Greenstock,False
+93,1430,10,11,George Robertson,George W Bush,False
+94,1719,35,35,Nestor Kirchner,Nestor Kirchner,True
+95,1234,7,12,Colin Powell,Gerhard Schroeder,False
+96,2435,7,34,Colin Powell,Megawati Sukarnoputri,False
+97,381,16,44,Hamid Karzai,Tom Daschle,False
+98,1207,44,31,Tom Daschle,Lleyton Hewitt,False
+99,1028,7,10,Colin Powell,George Robertson,False
+100,829,16,45,Hamid Karzai,Tom Ridge,False
+101,1491,25,18,John Negroponte,Hugo Chavez,False
+102,2710,11,14,George W Bush,Gray Davis,False
+103,2068,28,24,Junichiro Koizumi,John Ashcroft,False
+104,1722,35,36,Nestor Kirchner,Recep Tayyip Erdogan,False
+105,1997,2,11,Andre Agassi,George W Bush,False
+106,1016,18,23,Hugo Chavez,Jeremy Greenstock,False
+107,1891,11,19,George W Bush,Jack Straw,False
+108,1399,12,44,Gerhard Schroeder,Tom Daschle,False
+109,2012,17,16,Hans Blix,Hamid Karzai,False
+110,487,11,44,George W Bush,Tom Daschle,False
+111,1263,46,28,Tony Blair,Junichiro Koizumi,False
+112,2534,33,1,Mahmoud Abbas,Alvaro Uribe,False
+113,997,22,15,Jennifer Capriati,Guillermo Coria,False
+114,1715,11,49,George W Bush,Winona Ryder,False
+115,2447,7,7,Colin Powell,Colin Powell,True
+116,2069,11,38,George W Bush,Roh Moo-hyun,False
+117,331,30,10,Laura Bush,George Robertson,False
+118,998,11,38,George W Bush,Roh Moo-hyun,False
+119,2536,28,33,Junichiro Koizumi,Mahmoud Abbas,False
+120,2038,25,9,John Negroponte,Donald Rumsfeld,False
+121,1688,39,8,Rudolph Giuliani,David Beckham,False
+122,372,7,14,Colin Powell,Gray Davis,False
+123,2727,4,31,Arnold Schwarzenegger,Lleyton Hewitt,False
+124,1594,26,38,Jose Maria Aznar,Roh Moo-hyun,False
+125,2669,32,16,Luiz Inacio Lula da Silva,Hamid Karzai,False
+126,1595,32,1,Luiz Inacio Lula da Silva,Alvaro Uribe,False
+127,2654,11,47,George W Bush,Vicente Fox,False
+128,1685,7,26,Colin Powell,Jose Maria Aznar,False
+129,2409,36,10,Recep Tayyip Erdogan,George Robertson,False
+130,261,46,40,Tony Blair,Saddam Hussein,False
+131,2415,11,46,George W Bush,Tony Blair,False
+132,1925,27,5,Juan Carlos Ferrero,Atal Bihari Vajpayee,False
+133,2366,3,46,Ariel Sharon,Tony Blair,False
+134,1481,4,34,Arnold Schwarzenegger,Megawati Sukarnoputri,False
+135,1464,9,16,Donald Rumsfeld,Hamid Karzai,False
+136,2019,21,16,Jean Chretien,Hamid Karzai,False
+137,1270,37,16,Ricardo Lagos,Hamid Karzai,False
+138,19,11,31,George W Bush,Lleyton Hewitt,False
+139,838,49,22,Winona Ryder,Jennifer Capriati,False
+140,1105,24,24,John Ashcroft,John Ashcroft,True
+141,1232,43,35,Tiger Woods,Nestor Kirchner,False
+142,1294,3,16,Ariel Sharon,Hamid Karzai,False
+143,842,24,8,John Ashcroft,David Beckham,False
+144,888,12,4,Gerhard Schroeder,Arnold Schwarzenegger,False
+145,1756,46,23,Tony Blair,Jeremy Greenstock,False
+146,2437,48,42,Vladimir Putin,Silvio Berlusconi,False
+147,2204,11,18,George W Bush,Hugo Chavez,False
+148,751,45,1,Tom Ridge,Alvaro Uribe,False
+149,1922,11,19,George W Bush,Jack Straw,False
+150,1454,46,23,Tony Blair,Jeremy Greenstock,False
+151,1625,10,15,George Robertson,Guillermo Coria,False
+152,1118,45,23,Tom Ridge,Jeremy Greenstock,False
+153,722,46,44,Tony Blair,Tom Daschle,False
+154,1121,3,21,Ariel Sharon,Jean Chretien,False
+155,461,7,34,Colin Powell,Megawati Sukarnoputri,False
+156,2459,11,19,George W Bush,Jack Straw,False
+157,1323,11,26,George W Bush,Jose Maria Aznar,False
+158,1650,20,26,Jacques Chirac,Jose Maria Aznar,False
+159,2634,46,12,Tony Blair,Gerhard Schroeder,False
+160,160,8,10,David Beckham,George Robertson,False
+161,860,28,28,Junichiro Koizumi,Junichiro Koizumi,True
+162,1230,7,24,Colin Powell,John Ashcroft,False
+163,2569,2,23,Andre Agassi,Jeremy Greenstock,False
+164,41,11,11,George W Bush,George W Bush,True
+165,2442,3,23,Ariel Sharon,Jeremy Greenstock,False
+166,2350,46,34,Tony Blair,Megawati Sukarnoputri,False
+167,1012,12,24,Gerhard Schroeder,John Ashcroft,False
+168,1516,11,42,George W Bush,Silvio Berlusconi,False
+169,1651,11,16,George W Bush,Hamid Karzai,False
+170,1687,12,46,Gerhard Schroeder,Tony Blair,False
+171,847,17,38,Hans Blix,Roh Moo-hyun,False
+172,2732,46,26,Tony Blair,Jose Maria Aznar,False
+173,1408,7,44,Colin Powell,Tom Daschle,False
+174,2475,49,25,Winona Ryder,John Negroponte,False
+175,2286,9,9,Donald Rumsfeld,Donald Rumsfeld,True
+176,1136,6,12,Bill Clinton,Gerhard Schroeder,False
+177,2382,24,4,John Ashcroft,Arnold Schwarzenegger,False
+178,222,11,6,George W Bush,Bill Clinton,False
+179,1896,12,16,Gerhard Schroeder,Hamid Karzai,False
+180,1453,24,24,John Ashcroft,John Ashcroft,True
+181,237,7,23,Colin Powell,Jeremy Greenstock,False
+182,2371,11,11,George W Bush,George W Bush,True
+183,2001,21,42,Jean Chretien,Silvio Berlusconi,False
+184,1994,15,30,Guillermo Coria,Laura Bush,False
+185,833,11,11,George W Bush,George W Bush,True
+186,310,19,42,Jack Straw,Silvio Berlusconi,False
+187,881,9,46,Donald Rumsfeld,Tony Blair,False
+188,1298,11,16,George W Bush,Hamid Karzai,False
+189,2529,32,11,Luiz Inacio Lula da Silva,George W Bush,False
+190,128,27,10,Juan Carlos Ferrero,George Robertson,False
+191,1558,46,42,Tony Blair,Silvio Berlusconi,False
+192,21,11,34,George W Bush,Megawati Sukarnoputri,False
+193,2548,9,37,Donald Rumsfeld,Ricardo Lagos,False
+194,78,1,4,Alvaro Uribe,Arnold Schwarzenegger,False
+195,852,41,7,Serena Williams,Colin Powell,False
+196,102,46,23,Tony Blair,Jeremy Greenstock,False
+197,2766,11,11,George W Bush,George W Bush,True
+198,2229,48,18,Vladimir Putin,Hugo Chavez,False
+199,1905,0,14,Alejandro Toledo,Gray Davis,False
+200,1127,48,45,Vladimir Putin,Tom Ridge,False
+201,1467,29,42,Kofi Annan,Silvio Berlusconi,False
+202,64,0,30,Alejandro Toledo,Laura Bush,False
+203,137,11,11,George W Bush,George W Bush,True
+204,635,40,46,Saddam Hussein,Tony Blair,False
+205,2249,22,39,Jennifer Capriati,Rudolph Giuliani,False
+206,25,2,23,Andre Agassi,Jeremy Greenstock,False
+207,476,35,19,Nestor Kirchner,Jack Straw,False
+208,1299,37,28,Ricardo Lagos,Junichiro Koizumi,False
+209,374,9,34,Donald Rumsfeld,Megawati Sukarnoputri,False
+210,1293,6,5,Bill Clinton,Atal Bihari Vajpayee,False
+211,887,3,8,Ariel Sharon,David Beckham,False
+212,2025,2,30,Andre Agassi,Laura Bush,False
+213,2378,9,37,Donald Rumsfeld,Ricardo Lagos,False
+214,322,11,40,George W Bush,Saddam Hussein,False
+215,1320,18,33,Hugo Chavez,Mahmoud Abbas,False
+216,1974,27,26,Juan Carlos Ferrero,Jose Maria Aznar,False
+217,1588,17,49,Hans Blix,Winona Ryder,False
+218,1848,34,2,Megawati Sukarnoputri,Andre Agassi,False
+219,2540,35,49,Nestor Kirchner,Winona Ryder,False
+220,1344,13,26,Gloria Macapagal Arroyo,Jose Maria Aznar,False
+221,47,11,35,George W Bush,Nestor Kirchner,False
+222,737,11,38,George W Bush,Roh Moo-hyun,False
+223,700,31,39,Lleyton Hewitt,Rudolph Giuliani,False
+224,317,19,24,Jack Straw,John Ashcroft,False
+225,1350,14,8,Gray Davis,David Beckham,False
+226,2467,46,26,Tony Blair,Jose Maria Aznar,False
+227,1308,11,31,George W Bush,Lleyton Hewitt,False
+228,1803,14,23,Gray Davis,Jeremy Greenstock,False
+229,646,47,44,Vicente Fox,Tom Daschle,False
+230,539,18,38,Hugo Chavez,Roh Moo-hyun,False
+231,2159,7,28,Colin Powell,Junichiro Koizumi,False
+232,2465,46,31,Tony Blair,Lleyton Hewitt,False
+233,43,21,21,Jean Chretien,Jean Chretien,True
+234,2613,16,26,Hamid Karzai,Jose Maria Aznar,False
+235,221,41,25,Serena Williams,John Negroponte,False
+236,2504,48,0,Vladimir Putin,Alejandro Toledo,False
+237,1178,13,34,Gloria Macapagal Arroyo,Megawati Sukarnoputri,False
+238,1842,11,46,George W Bush,Tony Blair,False
+239,2726,27,30,Juan Carlos Ferrero,Laura Bush,False
+240,1857,11,37,George W Bush,Ricardo Lagos,False
+241,785,17,26,Hans Blix,Jose Maria Aznar,False
+242,2311,11,24,George W Bush,John Ashcroft,False
+243,1081,7,23,Colin Powell,Jeremy Greenstock,False
+244,2556,12,23,Gerhard Schroeder,Jeremy Greenstock,False
+245,135,23,19,Jeremy Greenstock,Jack Straw,False
+246,891,11,38,George W Bush,Roh Moo-hyun,False
+247,1494,7,39,Colin Powell,Rudolph Giuliani,False
+248,1422,11,19,George W Bush,Jack Straw,False
+249,638,44,28,Tom Daschle,Junichiro Koizumi,False
+250,2545,25,4,John Negroponte,Arnold Schwarzenegger,False
+251,2006,4,49,Arnold Schwarzenegger,Winona Ryder,False
+252,1252,12,10,Gerhard Schroeder,George Robertson,False
+253,149,46,36,Tony Blair,Recep Tayyip Erdogan,False
+254,2603,9,2,Donald Rumsfeld,Andre Agassi,False
+255,2313,37,39,Ricardo Lagos,Rudolph Giuliani,False
+256,1057,32,24,Luiz Inacio Lula da Silva,John Ashcroft,False
+257,1259,25,6,John Negroponte,Bill Clinton,False
+258,2338,11,49,George W Bush,Winona Ryder,False
+259,154,43,1,Tiger Woods,Alvaro Uribe,False
+260,690,11,20,George W Bush,Jacques Chirac,False
+261,2201,7,34,Colin Powell,Megawati Sukarnoputri,False
+262,736,21,19,Jean Chretien,Jack Straw,False
+263,1699,46,30,Tony Blair,Laura Bush,False
+264,2346,46,20,Tony Blair,Jacques Chirac,False
+265,2597,9,35,Donald Rumsfeld,Nestor Kirchner,False
+266,1512,17,19,Hans Blix,Jack Straw,False
+267,1322,12,26,Gerhard Schroeder,Jose Maria Aznar,False
+268,1736,46,37,Tony Blair,Ricardo Lagos,False
+269,1579,5,35,Atal Bihari Vajpayee,Nestor Kirchner,False
+270,2161,7,7,Colin Powell,Colin Powell,True
+271,297,13,26,Gloria Macapagal Arroyo,Jose Maria Aznar,False
+272,1339,11,38,George W Bush,Roh Moo-hyun,False
+273,1995,11,31,George W Bush,Lleyton Hewitt,False
+274,421,11,11,George W Bush,George W Bush,True
+275,517,48,43,Vladimir Putin,Tiger Woods,False
+276,1934,26,31,Jose Maria Aznar,Lleyton Hewitt,False
+277,1683,7,28,Colin Powell,Junichiro Koizumi,False
+278,1014,30,21,Laura Bush,Jean Chretien,False
+279,606,15,25,Guillermo Coria,John Negroponte,False
+280,2257,12,43,Gerhard Schroeder,Tiger Woods,False
+281,2525,28,32,Junichiro Koizumi,Luiz Inacio Lula da Silva,False
+282,601,12,11,Gerhard Schroeder,George W Bush,False
+283,2205,7,22,Colin Powell,Jennifer Capriati,False
+284,1529,9,41,Donald Rumsfeld,Serena Williams,False
+285,1022,11,30,George W Bush,Laura Bush,False
+286,92,3,14,Ariel Sharon,Gray Davis,False
+287,371,11,11,George W Bush,George W Bush,True
+288,1693,7,25,Colin Powell,John Negroponte,False
+289,1962,32,1,Luiz Inacio Lula da Silva,Alvaro Uribe,False
+290,2278,30,5,Laura Bush,Atal Bihari Vajpayee,False
+291,593,34,38,Megawati Sukarnoputri,Roh Moo-hyun,False
+292,1967,28,28,Junichiro Koizumi,Junichiro Koizumi,True
+293,2489,28,28,Junichiro Koizumi,Junichiro Koizumi,True
+294,2596,9,41,Donald Rumsfeld,Serena Williams,False
+295,336,48,25,Vladimir Putin,John Negroponte,False
+296,1676,41,40,Serena Williams,Saddam Hussein,False
+297,283,28,23,Junichiro Koizumi,Jeremy Greenstock,False
+298,68,32,30,Luiz Inacio Lula da Silva,Laura Bush,False
+299,49,32,23,Luiz Inacio Lula da Silva,Jeremy Greenstock,False
+300,1173,21,11,Jean Chretien,George W Bush,False
+301,42,3,14,Ariel Sharon,Gray Davis,False
+302,996,0,48,Alejandro Toledo,Vladimir Putin,False
+303,859,39,1,Rudolph Giuliani,Alvaro Uribe,False
+304,1195,8,14,David Beckham,Gray Davis,False
+305,572,32,39,Luiz Inacio Lula da Silva,Rudolph Giuliani,False
+306,828,18,18,Hugo Chavez,Hugo Chavez,True
+307,2186,11,11,George W Bush,George W Bush,True
+308,1686,11,9,George W Bush,Donald Rumsfeld,False
+309,205,21,42,Jean Chretien,Silvio Berlusconi,False
+310,2060,9,19,Donald Rumsfeld,Jack Straw,False
+311,2374,7,46,Colin Powell,Tony Blair,False
+312,796,4,48,Arnold Schwarzenegger,Vladimir Putin,False
+313,400,45,46,Tom Ridge,Tony Blair,False
+314,2495,9,31,Donald Rumsfeld,Lleyton Hewitt,False
+315,2450,22,49,Jennifer Capriati,Winona Ryder,False
+316,1726,10,35,George Robertson,Nestor Kirchner,False
+317,2637,21,34,Jean Chretien,Megawati Sukarnoputri,False
+318,1271,36,7,Recep Tayyip Erdogan,Colin Powell,False
+319,1287,26,13,Jose Maria Aznar,Gloria Macapagal Arroyo,False
+320,2746,11,11,George W Bush,George W Bush,True
+321,1226,18,26,Hugo Chavez,Jose Maria Aznar,False
+322,70,46,38,Tony Blair,Roh Moo-hyun,False
+323,1973,11,35,George W Bush,Nestor Kirchner,False
+324,1669,11,38,George W Bush,Roh Moo-hyun,False
+325,1414,18,22,Hugo Chavez,Jennifer Capriati,False
+326,2305,0,35,Alejandro Toledo,Nestor Kirchner,False
+327,1540,11,35,George W Bush,Nestor Kirchner,False
+328,2414,41,42,Serena Williams,Silvio Berlusconi,False
+329,29,36,9,Recep Tayyip Erdogan,Donald Rumsfeld,False
+330,366,42,14,Silvio Berlusconi,Gray Davis,False
+331,743,11,11,George W Bush,George W Bush,True
+332,1748,17,46,Hans Blix,Tony Blair,False
+333,296,7,29,Colin Powell,Kofi Annan,False
+334,1103,38,37,Roh Moo-hyun,Ricardo Lagos,False
+335,2282,36,42,Recep Tayyip Erdogan,Silvio Berlusconi,False
+336,2610,13,2,Gloria Macapagal Arroyo,Andre Agassi,False
+337,513,11,16,George W Bush,Hamid Karzai,False
+338,1710,11,34,George W Bush,Megawati Sukarnoputri,False
+339,183,7,19,Colin Powell,Jack Straw,False
+340,2434,22,16,Jennifer Capriati,Hamid Karzai,False
+341,1964,12,4,Gerhard Schroeder,Arnold Schwarzenegger,False
+342,45,4,44,Arnold Schwarzenegger,Tom Daschle,False
+343,600,11,14,George W Bush,Gray Davis,False
+344,386,46,46,Tony Blair,Tony Blair,True
+345,1143,11,2,George W Bush,Andre Agassi,False
+346,2482,34,35,Megawati Sukarnoputri,Nestor Kirchner,False
+347,1504,45,24,Tom Ridge,John Ashcroft,False
+348,615,15,49,Guillermo Coria,Winona Ryder,False
+349,428,34,34,Megawati Sukarnoputri,Megawati Sukarnoputri,True
+350,1570,38,16,Roh Moo-hyun,Hamid Karzai,False
+351,738,44,9,Tom Daschle,Donald Rumsfeld,False
+352,2198,11,11,George W Bush,George W Bush,True
+353,595,11,34,George W Bush,Megawati Sukarnoputri,False
+354,470,11,11,George W Bush,George W Bush,True
+355,1923,31,0,Lleyton Hewitt,Alejandro Toledo,False
+356,2492,7,26,Colin Powell,Jose Maria Aznar,False
+357,2628,20,49,Jacques Chirac,Winona Ryder,False
+358,82,12,29,Gerhard Schroeder,Kofi Annan,False
+359,896,27,30,Juan Carlos Ferrero,Laura Bush,False
+360,799,12,49,Gerhard Schroeder,Winona Ryder,False
+361,2227,11,46,George W Bush,Tony Blair,False
+362,1162,14,14,Gray Davis,Gray Davis,True
+363,409,11,29,George W Bush,Kofi Annan,False
+364,2724,41,42,Serena Williams,Silvio Berlusconi,False
+365,2202,11,38,George W Bush,Roh Moo-hyun,False
+366,307,7,20,Colin Powell,Jacques Chirac,False
+367,2237,20,49,Jacques Chirac,Winona Ryder,False
+368,2626,41,16,Serena Williams,Hamid Karzai,False
+369,2059,7,40,Colin Powell,Saddam Hussein,False
+370,1860,22,11,Jennifer Capriati,George W Bush,False
+371,2078,11,1,George W Bush,Alvaro Uribe,False
+372,1801,0,19,Alejandro Toledo,Jack Straw,False
+373,2493,11,6,George W Bush,Bill Clinton,False
+374,2541,46,39,Tony Blair,Rudolph Giuliani,False
+375,1421,19,33,Jack Straw,Mahmoud Abbas,False
+376,1961,24,21,John Ashcroft,Jean Chretien,False
+377,1336,11,14,George W Bush,Gray Davis,False
+378,1048,27,16,Juan Carlos Ferrero,Hamid Karzai,False
+379,189,23,28,Jeremy Greenstock,Junichiro Koizumi,False
+380,40,24,11,John Ashcroft,George W Bush,False
+381,2686,11,26,George W Bush,Jose Maria Aznar,False
+382,1027,11,14,George W Bush,Gray Davis,False
+383,1319,8,46,David Beckham,Tony Blair,False
+384,1171,41,19,Serena Williams,Jack Straw,False
+385,2399,4,23,Arnold Schwarzenegger,Jeremy Greenstock,False
+386,454,11,23,George W Bush,Jeremy Greenstock,False
+387,1460,46,21,Tony Blair,Jean Chretien,False
+388,554,41,10,Serena Williams,George Robertson,False
+389,2436,20,41,Jacques Chirac,Serena Williams,False
+390,2558,9,41,Donald Rumsfeld,Serena Williams,False
+391,2469,39,35,Rudolph Giuliani,Nestor Kirchner,False
+392,2381,11,31,George W Bush,Lleyton Hewitt,False
+393,2290,7,40,Colin Powell,Saddam Hussein,False
+394,320,29,29,Kofi Annan,Kofi Annan,True
+395,1705,8,38,David Beckham,Roh Moo-hyun,False
+396,2720,12,12,Gerhard Schroeder,Gerhard Schroeder,True
+397,1327,7,49,Colin Powell,Winona Ryder,False
+398,328,11,47,George W Bush,Vicente Fox,False
+399,2573,14,24,Gray Davis,John Ashcroft,False
+400,1152,11,30,George W Bush,Laura Bush,False
+401,558,46,15,Tony Blair,Guillermo Coria,False
+402,2142,18,12,Hugo Chavez,Gerhard Schroeder,False
+403,257,11,43,George W Bush,Tiger Woods,False
+404,2695,45,19,Tom Ridge,Jack Straw,False
+405,2532,46,24,Tony Blair,John Ashcroft,False
+406,2134,25,25,John Negroponte,John Negroponte,True
+407,1219,49,3,Winona Ryder,Ariel Sharon,False
+408,1939,11,9,George W Bush,Donald Rumsfeld,False
+409,1469,14,22,Gray Davis,Jennifer Capriati,False
+410,1566,11,31,George W Bush,Lleyton Hewitt,False
+411,1197,11,18,George W Bush,Hugo Chavez,False
+412,921,11,22,George W Bush,Jennifer Capriati,False
+413,2336,46,23,Tony Blair,Jeremy Greenstock,False
+414,1351,23,32,Jeremy Greenstock,Luiz Inacio Lula da Silva,False
+415,2082,41,25,Serena Williams,John Negroponte,False
+416,1042,11,5,George W Bush,Atal Bihari Vajpayee,False
+417,1703,11,5,George W Bush,Atal Bihari Vajpayee,False
+418,1636,12,30,Gerhard Schroeder,Laura Bush,False
+419,2133,41,42,Serena Williams,Silvio Berlusconi,False
+420,458,3,26,Ariel Sharon,Jose Maria Aznar,False
+421,2295,12,12,Gerhard Schroeder,Gerhard Schroeder,True
+422,536,11,11,George W Bush,George W Bush,True
+423,2363,43,35,Tiger Woods,Nestor Kirchner,False
+424,410,12,14,Gerhard Schroeder,Gray Davis,False
+425,251,7,9,Colin Powell,Donald Rumsfeld,False
+426,360,11,35,George W Bush,Nestor Kirchner,False
+427,209,11,38,George W Bush,Roh Moo-hyun,False
+428,2139,9,23,Donald Rumsfeld,Jeremy Greenstock,False
+429,699,3,16,Ariel Sharon,Hamid Karzai,False
+430,427,19,26,Jack Straw,Jose Maria Aznar,False
+431,1567,3,5,Ariel Sharon,Atal Bihari Vajpayee,False
+432,2440,13,43,Gloria Macapagal Arroyo,Tiger Woods,False
+433,1632,29,43,Kofi Annan,Tiger Woods,False
+434,1598,9,6,Donald Rumsfeld,Bill Clinton,False
+435,512,12,1,Gerhard Schroeder,Alvaro Uribe,False
+436,2004,11,35,George W Bush,Nestor Kirchner,False
+437,2551,24,28,John Ashcroft,Junichiro Koizumi,False
+438,2318,19,34,Jack Straw,Megawati Sukarnoputri,False
+439,2490,20,34,Jacques Chirac,Megawati Sukarnoputri,False
+440,1309,41,23,Serena Williams,Jeremy Greenstock,False
+441,1630,17,5,Hans Blix,Atal Bihari Vajpayee,False
+442,376,1,21,Alvaro Uribe,Jean Chretien,False
+443,172,11,11,George W Bush,George W Bush,True
+444,2127,7,22,Colin Powell,Jennifer Capriati,False
+445,1425,19,17,Jack Straw,Hans Blix,False
+446,1821,28,28,Junichiro Koizumi,Junichiro Koizumi,True
+447,1418,11,26,George W Bush,Jose Maria Aznar,False
+448,1384,11,38,George W Bush,Roh Moo-hyun,False
+449,1612,36,10,Recep Tayyip Erdogan,George Robertson,False
+450,1140,34,35,Megawati Sukarnoputri,Nestor Kirchner,False
+451,2672,7,25,Colin Powell,John Negroponte,False
+452,1865,35,14,Nestor Kirchner,Gray Davis,False
+453,1161,12,46,Gerhard Schroeder,Tony Blair,False
+454,2032,28,24,Junichiro Koizumi,John Ashcroft,False
+455,2423,11,37,George W Bush,Ricardo Lagos,False
+456,48,6,10,Bill Clinton,George Robertson,False
+457,494,9,3,Donald Rumsfeld,Ariel Sharon,False
+458,2619,48,19,Vladimir Putin,Jack Straw,False
+459,1277,24,9,John Ashcroft,Donald Rumsfeld,False
+460,587,12,23,Gerhard Schroeder,Jeremy Greenstock,False
+461,2630,39,16,Rudolph Giuliani,Hamid Karzai,False
+462,1592,22,31,Jennifer Capriati,Lleyton Hewitt,False
+463,2333,44,12,Tom Daschle,Gerhard Schroeder,False
+464,343,20,14,Jacques Chirac,Gray Davis,False
+465,832,11,11,George W Bush,George W Bush,True
+466,1238,7,22,Colin Powell,Jennifer Capriati,False
+467,1147,21,34,Jean Chretien,Megawati Sukarnoputri,False
+468,913,11,31,George W Bush,Lleyton Hewitt,False
+469,837,30,18,Laura Bush,Hugo Chavez,False
+470,1538,24,0,John Ashcroft,Alejandro Toledo,False
+471,977,11,12,George W Bush,Gerhard Schroeder,False
+472,1276,7,38,Colin Powell,Roh Moo-hyun,False
+473,2209,11,26,George W Bush,Jose Maria Aznar,False
+474,15,1,26,Alvaro Uribe,Jose Maria Aznar,False
+475,1950,37,14,Ricardo Lagos,Gray Davis,False
+476,1746,3,26,Ariel Sharon,Jose Maria Aznar,False
+477,895,7,4,Colin Powell,Arnold Schwarzenegger,False
+478,1526,11,10,George W Bush,George Robertson,False
+479,2146,40,42,Saddam Hussein,Silvio Berlusconi,False
+480,939,18,46,Hugo Chavez,Tony Blair,False
+481,679,28,16,Junichiro Koizumi,Hamid Karzai,False
+482,1771,13,20,Gloria Macapagal Arroyo,Jacques Chirac,False
+483,603,42,18,Silvio Berlusconi,Hugo Chavez,False
+484,353,45,49,Tom Ridge,Winona Ryder,False
+485,764,24,14,John Ashcroft,Gray Davis,False
+486,1318,13,26,Gloria Macapagal Arroyo,Jose Maria Aznar,False
+487,1770,33,2,Mahmoud Abbas,Andre Agassi,False
+488,2003,0,39,Alejandro Toledo,Rudolph Giuliani,False
+489,2199,7,15,Colin Powell,Guillermo Coria,False
+490,2213,11,35,George W Bush,Nestor Kirchner,False
+491,2426,7,19,Colin Powell,Jack Straw,False
+492,1657,3,34,Ariel Sharon,Megawati Sukarnoputri,False
+493,55,46,27,Tony Blair,Juan Carlos Ferrero,False
+494,2486,36,26,Recep Tayyip Erdogan,Jose Maria Aznar,False
+495,826,43,35,Tiger Woods,Nestor Kirchner,False
+496,1574,21,46,Jean Chretien,Tony Blair,False
+497,2135,4,26,Arnold Schwarzenegger,Jose Maria Aznar,False
+498,2385,2,21,Andre Agassi,Jean Chretien,False
+499,176,3,20,Ariel Sharon,Jacques Chirac,False
+500,2177,43,29,Tiger Woods,Kofi Annan,False
+501,825,5,5,Atal Bihari Vajpayee,Atal Bihari Vajpayee,True
+502,2219,31,16,Lleyton Hewitt,Hamid Karzai,False
+503,1343,32,22,Luiz Inacio Lula da Silva,Jennifer Capriati,False
+504,491,38,44,Roh Moo-hyun,Tom Daschle,False
+505,943,47,19,Vicente Fox,Jack Straw,False
+506,367,11,49,George W Bush,Winona Ryder,False
+507,1604,7,34,Colin Powell,Megawati Sukarnoputri,False
+508,2380,19,26,Jack Straw,Jose Maria Aznar,False
+509,2024,16,23,Hamid Karzai,Jeremy Greenstock,False
+510,312,20,34,Jacques Chirac,Megawati Sukarnoputri,False
+511,162,46,30,Tony Blair,Laura Bush,False
+512,2405,11,36,George W Bush,Recep Tayyip Erdogan,False
+513,11,35,11,Nestor Kirchner,George W Bush,False
+514,254,7,28,Colin Powell,Junichiro Koizumi,False
+515,418,28,19,Junichiro Koizumi,Jack Straw,False
+516,2765,15,42,Guillermo Coria,Silvio Berlusconi,False
+517,2132,4,10,Arnold Schwarzenegger,George Robertson,False
+518,901,32,34,Luiz Inacio Lula da Silva,Megawati Sukarnoputri,False
+519,1221,16,21,Hamid Karzai,Jean Chretien,False
+520,1132,6,48,Bill Clinton,Vladimir Putin,False
+521,2343,7,7,Colin Powell,Colin Powell,True
+522,1090,29,40,Kofi Annan,Saddam Hussein,False
+523,657,14,19,Gray Davis,Jack Straw,False
+524,1714,39,11,Rudolph Giuliani,George W Bush,False
+525,1149,11,11,George W Bush,George W Bush,True
+526,1640,12,15,Gerhard Schroeder,Guillermo Coria,False
+527,91,18,19,Hugo Chavez,Jack Straw,False
+528,382,42,16,Silvio Berlusconi,Hamid Karzai,False
+529,626,49,46,Winona Ryder,Tony Blair,False
+530,2379,40,15,Saddam Hussein,Guillermo Coria,False
+531,234,46,16,Tony Blair,Hamid Karzai,False
+532,1534,11,34,George W Bush,Megawati Sukarnoputri,False
+533,1591,26,26,Jose Maria Aznar,Jose Maria Aznar,True
+534,2702,11,42,George W Bush,Silvio Berlusconi,False
+535,2425,11,11,George W Bush,George W Bush,True
+536,1306,11,8,George W Bush,David Beckham,False
+537,2033,7,3,Colin Powell,Ariel Sharon,False
+538,983,39,1,Rudolph Giuliani,Alvaro Uribe,False
+539,2698,11,6,George W Bush,Bill Clinton,False
+540,77,7,21,Colin Powell,Jean Chretien,False
+541,817,11,11,George W Bush,George W Bush,True
+542,1835,11,24,George W Bush,John Ashcroft,False
+543,2642,46,47,Tony Blair,Vicente Fox,False
+544,2653,48,7,Vladimir Putin,Colin Powell,False
+545,1515,3,16,Ariel Sharon,Hamid Karzai,False
+546,483,31,16,Lleyton Hewitt,Hamid Karzai,False
+547,2477,9,19,Donald Rumsfeld,Jack Straw,False
+548,1999,23,23,Jeremy Greenstock,Jeremy Greenstock,True
+549,1502,47,35,Vicente Fox,Nestor Kirchner,False
+550,147,37,42,Ricardo Lagos,Silvio Berlusconi,False
+551,72,3,34,Ariel Sharon,Megawati Sukarnoputri,False
+552,2406,0,35,Alejandro Toledo,Nestor Kirchner,False
+553,378,9,34,Donald Rumsfeld,Megawati Sukarnoputri,False
+554,107,33,21,Mahmoud Abbas,Jean Chretien,False
+555,2512,23,49,Jeremy Greenstock,Winona Ryder,False
+556,2417,1,4,Alvaro Uribe,Arnold Schwarzenegger,False
+557,188,7,9,Colin Powell,Donald Rumsfeld,False
+558,519,7,28,Colin Powell,Junichiro Koizumi,False
+559,1802,11,23,George W Bush,Jeremy Greenstock,False
+560,1296,48,23,Vladimir Putin,Jeremy Greenstock,False
+561,255,45,35,Tom Ridge,Nestor Kirchner,False
+562,618,48,30,Vladimir Putin,Laura Bush,False
+563,285,32,38,Luiz Inacio Lula da Silva,Roh Moo-hyun,False
+564,535,7,14,Colin Powell,Gray Davis,False
+565,1721,11,0,George W Bush,Alejandro Toledo,False
+566,245,44,42,Tom Daschle,Silvio Berlusconi,False
+567,2,3,33,Ariel Sharon,Mahmoud Abbas,False
+568,146,5,19,Atal Bihari Vajpayee,Jack Straw,False
+569,780,18,18,Hugo Chavez,Hugo Chavez,True
+570,696,7,26,Colin Powell,Jose Maria Aznar,False
+571,2516,38,8,Roh Moo-hyun,David Beckham,False
+572,702,20,16,Jacques Chirac,Hamid Karzai,False
+573,2173,22,46,Jennifer Capriati,Tony Blair,False
+574,2076,22,23,Jennifer Capriati,Jeremy Greenstock,False
+575,1854,7,44,Colin Powell,Tom Daschle,False
+576,2575,20,38,Jacques Chirac,Roh Moo-hyun,False
+577,332,11,35,George W Bush,Nestor Kirchner,False
+578,1825,11,11,George W Bush,George W Bush,True
+579,1478,5,15,Atal Bihari Vajpayee,Guillermo Coria,False
+580,334,46,23,Tony Blair,Jeremy Greenstock,False
+581,1047,46,1,Tony Blair,Alvaro Uribe,False
+582,974,31,22,Lleyton Hewitt,Jennifer Capriati,False
+583,243,37,39,Ricardo Lagos,Rudolph Giuliani,False
+584,576,21,35,Jean Chretien,Nestor Kirchner,False
+585,941,13,49,Gloria Macapagal Arroyo,Winona Ryder,False
+586,1265,11,14,George W Bush,Gray Davis,False
+587,464,7,26,Colin Powell,Jose Maria Aznar,False
+588,1757,27,42,Juan Carlos Ferrero,Silvio Berlusconi,False
+589,1486,37,5,Ricardo Lagos,Atal Bihari Vajpayee,False
+590,1544,9,15,Donald Rumsfeld,Guillermo Coria,False
+591,1316,11,24,George W Bush,John Ashcroft,False
+592,2093,11,12,George W Bush,Gerhard Schroeder,False
+593,1395,1,42,Alvaro Uribe,Silvio Berlusconi,False
+594,1600,26,8,Jose Maria Aznar,David Beckham,False
+595,1743,10,40,George Robertson,Saddam Hussein,False
+596,1881,7,40,Colin Powell,Saddam Hussein,False
+597,375,36,49,Recep Tayyip Erdogan,Winona Ryder,False
+598,931,36,19,Recep Tayyip Erdogan,Jack Straw,False
+599,26,12,12,Gerhard Schroeder,Gerhard Schroeder,True
+600,503,11,31,George W Bush,Lleyton Hewitt,False
+601,1911,47,21,Vicente Fox,Jean Chretien,False
+602,2036,11,1,George W Bush,Alvaro Uribe,False
+603,28,4,46,Arnold Schwarzenegger,Tony Blair,False
+604,2736,46,28,Tony Blair,Junichiro Koizumi,False
+605,2607,42,9,Silvio Berlusconi,Donald Rumsfeld,False
+606,132,7,28,Colin Powell,Junichiro Koizumi,False
+607,1646,24,21,John Ashcroft,Jean Chretien,False
+608,298,1,13,Alvaro Uribe,Gloria Macapagal Arroyo,False
+609,2183,18,16,Hugo Chavez,Hamid Karzai,False
+610,2565,34,41,Megawati Sukarnoputri,Serena Williams,False
+611,2757,46,46,Tony Blair,Tony Blair,True
+612,1965,6,46,Bill Clinton,Tony Blair,False
+613,2009,33,34,Mahmoud Abbas,Megawati Sukarnoputri,False
+614,214,13,49,Gloria Macapagal Arroyo,Winona Ryder,False
+615,2729,8,49,David Beckham,Winona Ryder,False
+616,1762,7,33,Colin Powell,Mahmoud Abbas,False
+617,272,11,23,George W Bush,Jeremy Greenstock,False
+618,76,31,10,Lleyton Hewitt,George Robertson,False
+619,139,15,44,Guillermo Coria,Tom Daschle,False
+620,963,23,26,Jeremy Greenstock,Jose Maria Aznar,False
+621,414,11,37,George W Bush,Ricardo Lagos,False
+622,1480,48,2,Vladimir Putin,Andre Agassi,False
+623,2281,15,26,Guillermo Coria,Jose Maria Aznar,False
+624,718,22,26,Jennifer Capriati,Jose Maria Aznar,False
+625,1982,7,11,Colin Powell,George W Bush,False
+626,1932,25,47,John Negroponte,Vicente Fox,False
+627,2449,21,16,Jean Chretien,Hamid Karzai,False
+628,2320,9,11,Donald Rumsfeld,George W Bush,False
+629,2212,41,35,Serena Williams,Nestor Kirchner,False
+630,2587,30,30,Laura Bush,Laura Bush,True
+631,1772,11,43,George W Bush,Tiger Woods,False
+632,412,30,13,Laura Bush,Gloria Macapagal Arroyo,False
+633,2056,29,43,Kofi Annan,Tiger Woods,False
+634,279,25,38,John Negroponte,Roh Moo-hyun,False
+635,508,11,30,George W Bush,Laura Bush,False
+636,1302,20,35,Jacques Chirac,Nestor Kirchner,False
+637,2155,14,26,Gray Davis,Jose Maria Aznar,False
+638,667,17,40,Hans Blix,Saddam Hussein,False
+639,573,24,18,John Ashcroft,Hugo Chavez,False
+640,1882,25,23,John Negroponte,Jeremy Greenstock,False
+641,2240,38,38,Roh Moo-hyun,Roh Moo-hyun,True
+642,598,47,15,Vicente Fox,Guillermo Coria,False
+643,1227,7,35,Colin Powell,Nestor Kirchner,False
+644,647,11,19,George W Bush,Jack Straw,False
+645,1311,11,47,George W Bush,Vicente Fox,False
+646,1179,2,46,Andre Agassi,Tony Blair,False
+647,695,35,2,Nestor Kirchner,Andre Agassi,False
+648,1796,11,11,George W Bush,George W Bush,True
+649,2120,12,24,Gerhard Schroeder,John Ashcroft,False
+650,1819,11,5,George W Bush,Atal Bihari Vajpayee,False
+651,1518,11,40,George W Bush,Saddam Hussein,False
+652,9,11,49,George W Bush,Winona Ryder,False
+653,53,7,44,Colin Powell,Tom Daschle,False
+654,1493,7,43,Colin Powell,Tiger Woods,False
+655,1913,24,35,John Ashcroft,Nestor Kirchner,False
+656,1447,30,16,Laura Bush,Hamid Karzai,False
+657,1853,17,40,Hans Blix,Saddam Hussein,False
+658,2288,4,4,Arnold Schwarzenegger,Arnold Schwarzenegger,True
+659,800,11,14,George W Bush,Gray Davis,False
+660,861,7,20,Colin Powell,Jacques Chirac,False
+661,2526,31,38,Lleyton Hewitt,Roh Moo-hyun,False
+662,2624,40,5,Saddam Hussein,Atal Bihari Vajpayee,False
+663,883,42,28,Silvio Berlusconi,Junichiro Koizumi,False
+664,1487,20,16,Jacques Chirac,Hamid Karzai,False
+665,1978,6,15,Bill Clinton,Guillermo Coria,False
+666,1205,33,44,Mahmoud Abbas,Tom Daschle,False
+667,1364,38,4,Roh Moo-hyun,Arnold Schwarzenegger,False
+668,1317,18,18,Hugo Chavez,Hugo Chavez,True
+669,2023,34,21,Megawati Sukarnoputri,Jean Chretien,False
+670,1998,9,19,Donald Rumsfeld,Jack Straw,False
+671,2646,11,4,George W Bush,Arnold Schwarzenegger,False
+672,2763,47,12,Vicente Fox,Gerhard Schroeder,False
+673,569,13,49,Gloria Macapagal Arroyo,Winona Ryder,False
+674,1634,28,46,Junichiro Koizumi,Tony Blair,False
+675,480,18,0,Hugo Chavez,Alejandro Toledo,False
+676,1242,11,42,George W Bush,Silvio Berlusconi,False
+677,665,22,26,Jennifer Capriati,Jose Maria Aznar,False
+678,1869,40,12,Saddam Hussein,Gerhard Schroeder,False
+679,1283,44,26,Tom Daschle,Jose Maria Aznar,False
+680,1374,18,1,Hugo Chavez,Alvaro Uribe,False
+681,701,9,11,Donald Rumsfeld,George W Bush,False
+682,2670,7,38,Colin Powell,Roh Moo-hyun,False
+683,2327,5,38,Atal Bihari Vajpayee,Roh Moo-hyun,False
+684,191,11,40,George W Bush,Saddam Hussein,False
+685,580,48,49,Vladimir Putin,Winona Ryder,False
+686,2579,11,38,George W Bush,Roh Moo-hyun,False
+687,271,11,11,George W Bush,George W Bush,True
+688,1188,30,10,Laura Bush,George Robertson,False
+689,681,5,43,Atal Bihari Vajpayee,Tiger Woods,False
+690,1401,18,28,Hugo Chavez,Junichiro Koizumi,False
+691,2304,17,26,Hans Blix,Jose Maria Aznar,False
+692,1055,12,11,Gerhard Schroeder,George W Bush,False
+693,567,46,12,Tony Blair,Gerhard Schroeder,False

@@ -1,0 +1,19 @@
+{
+  "base": "lfw",
+  "representacion": "PCA",
+  "ensamble": "ADA",
+  "estrategia": "Grid",
+  "best_index": 11,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 1.0, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 12,
+  "n_folds": 3,
+  "f1_cv": 0.06939609072558182,
+  "de_cv": 0.02096656383340331,
+  "tiempo_busqueda_s": 52.49924870900577,
+  "tiempo_reajuste_s": 3.2095160484313965,
+  "contexto_sha256": "ad7e4df47d1a06ea578b8d4cf144ee948bd71288938f728cf1da72aabca8932f",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "40d30813948034b052df283a3d984b22718e7fe6ed1f3e7e4450cb83a47a6210",
+  "modelo_sha256": "0eaa8207f05765560027221433a51f934b8636ff94aec14b27567136ceeaaeb3",
+  "terminada": "2026-12-16T04:31:14.802575-03:00"
+}

@@ -1,0 +1,28 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos públicos: se descargan con `python main.py datos`
+data/cache/*
+!data/cache/.gitkeep
+
+# Corridas propias; la entregada es resultados/oficial
+resultados/*
+!resultados/oficial/
+*.tmp
+
+# Registro de trabajo y ZIP de entrega
+bitacora/
+entrega/
+
+# Material docente y sistema
+docs/
+.DS_Store
+.vscode/
+.github/modernize/

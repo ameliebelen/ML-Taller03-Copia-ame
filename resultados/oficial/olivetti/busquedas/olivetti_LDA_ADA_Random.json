@@ -1,0 +1,19 @@
+{
+  "base": "olivetti",
+  "representacion": "LDA",
+  "ensamble": "ADA",
+  "estrategia": "Random",
+  "best_index": 1,
+  "mejores_parametros": "{'clasificador__estimator__max_depth': 2, 'clasificador__learning_rate': 0.1, 'clasificador__n_estimators': 200}",
+  "n_candidatos": 6,
+  "n_folds": 3,
+  "f1_cv": 0.277289112005819,
+  "de_cv": 0.07886337096125791,
+  "tiempo_busqueda_s": 3.2813795410038438,
+  "tiempo_reajuste_s": 0.3010292053222656,
+  "contexto_sha256": "9f5a2c6e8e8c563fd523cfdddea33553d4b30bbf2db0eab29c04320102bb1d0d",
+  "sesion": "2026-12-16T04:24:57.951526-03:00",
+  "cv_sha256": "75a7d32d0d902c4a48b893f617e8105b73dd8c5f0e4c3735297a84b6e207ae30",
+  "modelo_sha256": "43fced2db90d7c3c1b619448bc435eab6d23578f4aa1e7e766e6760b8515cfb3",
+  "terminada": "2026-12-16T04:26:41.160708-03:00"
+}
