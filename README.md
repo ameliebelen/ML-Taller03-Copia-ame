@@ -2,10 +2,14 @@
 
 **Asignatura:** Machine Learning (2026-02), Universidad Católica del Norte
 **Autores:** Martín Droguett Robledo y Amelie Valderrama Campos
+**Aplicación web desplegada:**
+https://ml-taller03-ensambles.streamlit.app/
 
 El proyecto reconoce a qué persona conocida pertenece una fotografía. Compara tres representaciones (PCA, LDA y Fisherfaces), tres ensambles (Random Forest, AdaBoost y Gradient Boosting) y dos búsquedas de hiperparámetros (`GridSearchCV` y `RandomizedSearchCV`) en Olivetti y LFW. Son 18 búsquedas por base y 36 en total.
 
 ## 1. Instalación
+
+En Windows, se recomienda ejecutar los comandos desde Anaconda Prompt si Conda no está disponible directamente en la terminal de Visual Studio Code.
 
 Requiere Conda (Miniconda o Anaconda). Desde la carpeta del proyecto:
 
@@ -48,6 +52,14 @@ Si la ejecución se interrumpe, al repetir el comando continúa desde la última
 
 Los tiempos dependen del equipo y de qué más esté ejecutando. Para compararlos conviene que la corrida no se interrumpa; cada registro de `busquedas/` guarda la sesión en que se midió. `verificar` recalcula todo desde los archivos guardados y vuelve a predecir con los 36 modelos, pero no repite las búsquedas.
 
+### Verificación entre plataformas
+
+La ejecución experimental original se realizó en macOS sobre un procesador Apple M4. En una verificación independiente realizada en Windows se obtuvieron 10 de 11 comprobaciones satisfactorias.
+
+Se identificó una diferencia en una de las 694 predicciones de TEST de LFW para la configuración PCA + Gradient Boosting + RandomizedSearchCV. Esta discrepancia podría estar asociada a diferencias de precisión numérica entre plataformas.
+
+Los resultados experimentales originales se conservaron sin modificaciones.
+
 ## 3. Protocolo
 
 1. **Datos.** Olivetti tiene 400 fotos de 40 personas. De LFW se usan las personas con al menos 20 fotos y, de ellas, las 50 con más imágenes, con todas sus fotos. Los empates se resuelven por el ID original.
@@ -74,6 +86,14 @@ Los tiempos dependen del equipo y de qué más esté ejecutando. Para compararlo
 **Ajustes.** 324 candidatos × 3 folds = 972 ajustes de validación cruzada, más 36 reajustes: 1.008 pipelines ajustados. Todo corre en serie, con `n_jobs=1` y un hilo para el álgebra lineal.
 
 ## 4. Resultados
+### Configuraciones recomendadas
+
+| Base | Representación | Ensamble | Búsqueda | Macro-F1 CV | Macro-F1 TEST | Accuracy TEST |
+|---|---|---|---|---:|---:|---:|
+| Olivetti | LDA | Random Forest | RandomizedSearchCV | 0.9306 | 0.9576 | 0.9600 |
+| LFW | Fisherfaces | Random Forest | RandomizedSearchCV | 0.4294 | 0.4966 | 0.5994 |
+
+RandomizedSearchCV permitió reducir los tiempos acumulados de búsqueda en un 49,12 % en Olivetti y un 46,34 % en LFW, manteniendo un desempeño de validación cercano al de GridSearchCV en las configuraciones recomendadas.
 
 En `resultados/oficial/`:
 
@@ -105,6 +125,12 @@ Con la misma semilla, los puntajes se repiten exactamente en un mismo equipo. En
 ## 5. Interfaz web
 
 `streamlit run app.py` permite elegir corrida, base, representación, ensamble, búsqueda y una foto de TEST, con un filtro para ver aciertos o errores. Parte con el modelo elegido por validación cruzada. La interfaz nunca entrena: si falta un archivo o no corresponde a los datos actuales, muestra el comando que lo regenera. La primera vez descarga las bases si no están en la caché.
+
+### Despliegue público
+
+La aplicación se encuentra desplegada en Streamlit Community Cloud:
+
+https://ml-taller03-ensambles.streamlit.app/
 
 ## 6. Estructura
 
